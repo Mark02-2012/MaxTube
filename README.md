@@ -30,11 +30,7 @@
 
 <h1 align="center">Must read</h1>
 
-**1. I removed download table and all releases' files due to legal reasons;**
 ### FOR PRECOMPILED RELEASES AND ANNOUNCEMENTS JOIN MY TELEGRAM CHANNEL 👉[LINK TO JOIN](https://t.me/Mark02workshop_official)👈 (If t.me links do not work, search for this on Telegram: `@Mark02workshop_official`)
-
-**2. I also created a tweak to fix playback issues! You can find it in the GitHub Actions and [in the official repository](https://github.com/Mark02-2012/YTPlaybackFix)
-Note: my tweak to fix playback issues will not be anymore in my precompiled IPAs, as YTPlus now has its own fix, will use and recommend using mine only with older YTPlus versions than 6.0b1**
 
 ## Table of Contents
 - [Screenshots of YouTube Plus](#screenshots-of-youtube-plus)
