@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-   <strong>Want more info about my MaxTube?</strong> Read <a href="#what-means-maxtube-and-ytplusm-diy">What Means MaxTube and YTPlusM DIY</a>.
+   <strong>Want more info about my MaxTube?</strong> Read <a href="#what-means-maxtube-and-ytplusm">What Means MaxTube and YTPlusM DIY</a>.
 </p>
 
 <h1 align="center">Must read</h1>
@@ -39,7 +39,7 @@
 - [Reviews](#reviews)
 - [How to build YouTube Plus and MaxTube app using GitHub Actions](#how-to-build-youtube-plus-and-maxtube-app-using-github-actions)
 - [How to find decrypted YouTube IPAs](#how-to-find-decrypted-youtube-ipas)
-- [What Means MaxTube and YTPlusM DIY](#what-means-maxtube-and-ytplusm-diy)
+- [What Means MaxTube and YTPlusM](#what-means-maxtube-and-ytplusm)
 - [MaxTube versions changelog](#maxtube-versions-changelog)
 - [Supported YouTube Version](#supported-youtube-version)
 - [Supported YouTube Version For iOS 15](#supported-youtube-version-for-ios-15)
@@ -170,21 +170,14 @@ Review by [@qbap](https://github.com/qbap) on ONE Jailbreak: https://onejailbrea
 3. On the search bar, type "YouTube", click on "Search" and YouTube
 4. Scroll down and click on "Download for free" to download the latest available version immediately, click on "Previous versions" instead to download older versions
 
-## What Means MaxTube and YTPlusM DIY
+## What Means MaxTube and YTPlusM
 <details>
- <summary><strong>MaxTube</strong></summary>
-<p><strong>MaxTube</strong> is my fork of <a href="https://github.com/dayanch96/YTLite">YTPlus/YTLite</a> that has <strong>twelve more tweaks integrated</strong> (<a href="https://github.com/fosterbarnes/YTweaks">YTweaks</a>, <a href="https://github.com/castdrian/Gonerino">Gonerino</a>, <a href="https://github.com/PoomSmart/YouSpeed">YouSpeed</a>, <a href="https://github.com/arichornlover/YTLowContrastMode">YTLowContrastMode</a>, <a href="https://github.com/VasirakCalgux/VolumeBoostYT">VolumeBoostYT</a>, <a href="https://github.com/PoomSmart/YouGetCaption">YouGetCaption</a>, my tweak <a href="https://github.com/Mark02-2012/YTPlaybackFix">YTPlaybackFix</a>, <a href="https://github.com/PoomSmart/YouChooseQuality">YouChooseQuality</a>, <a href="https://github.com/Tonwalter888/YouShare">YouShare</a>, <a href="https://github.com/bhackel/YouLoop">YouLoop</a> and <a href="https://github.com/PoomSmart/YouMute">YouMute</a>) + YTPlus/YTLite without subscription required. <strong>YTPlus releases will not have those extra tweaks, but only YTPlus/YTLite YouPiP, YTUHD, Return-YouTube-Dislikes, YouQuality, DontEatMyContent and YTABConfig.</strong>
+ <summary><strong>Read here</strong></summary>
+<p><strong>MaxTube</strong> is my fork of <a href="https://github.com/dayanch96/YTLite">YTPlus/YTLite</a> that has <strong>fourteen more tweaks integrated</strong> (<a href="https://github.com/fosterbarnes/YTweaks">YTweaks</a>, <a href="https://github.com/castdrian/Gonerino">Gonerino</a>, <a href="https://github.com/PoomSmart/YouSpeed">YouSpeed</a>, <a href="https://github.com/arichornlover/YTLowContrastMode">YTLowContrastMode</a>, <a href="https://github.com/VasirakCalgux/VolumeBoostYT">VolumeBoostYT</a>, <a href="https://github.com/PoomSmart/YouGetCaption">YouGetCaption</a>, my tweak <a href="https://github.com/Mark02-2012/YTPlaybackFix">YTPlaybackFix</a>, <a href="https://github.com/PoomSmart/YouChooseQuality">YouChooseQuality</a>, <a href="https://github.com/Tonwalter888/YouShare">YouShare</a>, <a href="https://github.com/bhackel/YouLoop">YouLoop</a> <a href="https://github.com/PoomSmart/YouMute">YouMute</a>, YTLocalQueue and YTGIFBar) + YTPlus/YTLite without subscription required.
 
 <strong>But why the old name was "YTPlusM"?</strong>
 Well, the original project is named <a href="https://github.com/dayanch96/YTLite">YTPlus</a>, so since my fork provides more advantages, I wanted to add an "M" to indicate that it's YTPlus, but improved by me, Mark02.
 </p>
-</details>
-
-
-<details>
-  <summary><strong>YTPlusM DIY</strong></summary>
-<p><strong>Old secondary repository for building YTPlusM (now MaxTube) IPAs with GitHub Actions (deleted);
-<li><strong>Read more <a href="#must-read">here</a></strong></li></p>
 </details>
 
 ## MaxTube versions changelog
