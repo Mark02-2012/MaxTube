@@ -1,6 +1,6 @@
 <h1 align="center">MaxTube</h1>
 <p align="center">
-  <img src="Resources/MaxTube_logo.png" width="435"><br>
+  <img src="Resources/MaxTube_logo.jpg" width="435"><br>
   The best fork of <a href="https://github.com/dayanch96/YTLite">YTPlus</a>, the incredible enhancer for the YouTube app on iOS. Features over 100 customizable options, updated to the latest version without any subscription, packed with even more tweaks than the original and with extra tweaks created or forked by me.
 </p>
 
