@@ -235,7 +235,7 @@ Returned to the original VolumeBoostYT tweak because the fork used in MaxTube 1.
 <li><strong>2.1.1 (November 11 2026):</strong></li>
 • Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you may be experiencing; if you encounter problems with it in LiveContainer, please let me know, though it should be working normally)
 
-<li><strong>2.1.1 (November 28 2026):</strong></li>
+<li><strong>3.0 (November 28 2026):</strong></li>
 • Settings are now divided into multiple parts for specific tweaks; the MaxTube Extras Tweak section remains dedicated to my tweaks/forks of tweaks
 
 • Added YTGIFBar, a tweak to trasform the seekbar scrubbler of YouTube in an animated GIF or a static photo; the default GIF is a running Pikatchu, enjoy customizing your seekbar!
