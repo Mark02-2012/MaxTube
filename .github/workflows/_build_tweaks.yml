@@ -168,20 +168,23 @@ jobs:
           deb_url="https://github.com/Mark02-2012/MaxTube/releases/download/YTPlusVersions/com.dvntm.ytlite_${{ inputs.tweak_version }}_iphoneos-arm.deb"
           wget "$deb_url" --no-verbose -O ytplus.deb
 
-      - name: Download YTLocalQueue 1.0.0
+      - name: Download YTLocalQueue 1.1.0
         if: ${{ inputs.enable_ytlocalqueue }}
         run: |
-          wget "https://files.catbox.moe/glhygu.deb" --no-verbose -O ytlocalqueue.deb
+          wget "https://files.catbox.moe/3t8zb2.deb" --no-verbose -O ytlocalqueue.deb
 
-      - name: Download YTGIFBar 0.1.4
+      - name: Download YTGIFBar 0.1.5
         if: ${{ inputs.enable_ytgifbar }}
         run: |
-          wget "https://files.catbox.moe/dfaepv.deb" --no-verbose -O ytgifbar.deb
+          wget "https://files.catbox.moe/ot36b9.deb" --no-verbose -O ytgifbar.deb
 
-      - name: Download MaxTube Sections 1.4.0 deb file
-        if: ${{ inputs.enable_ytlocalqueue || inputs.enable_ytlcm || inputs.enable_ytpfBETA || inputs.enable_ytpf || inputs.enable_ytgifbar }}
+      - name: Download MaxTube Sections 1.4.0
         run: |
           wget "https://files.catbox.moe/qqhvsg.deb" --no-verbose -O maxtubesections.deb
+
+      - name: Download MaxTubeInfos 1.0.0
+        run: |
+          wget "https://files.catbox.moe/tlaxxn.deb" --no-verbose -O maxtubeinfos.deb
 
       - name: Download YouTube Plus (by URL)
         if: ${{ inputs.tweak_url != '' }}
