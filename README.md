@@ -246,18 +246,35 @@ Returned to the original VolumeBoostYT tweak because the fork used in MaxTube 1.
 <li><strong>2.1.1 (November 11 2026):</strong></li>
 • Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you may be experiencing; if you encounter problems with it in LiveContainer, please let me know, though it should be working normally)
 
+<li><strong>2.1.1 (November 28 2026):</strong></li>
+• Settings are now divided into multiple parts for specific tweaks; the MaxTube Extras Tweak section remains dedicated to my tweaks/forks of tweaks
+
+• Added YTGIFBar, a tweak to trasform the seekbar scrubbler of YouTube in an animated GIF or a static photo; the default GIF is a running Pikatchu, enjoy customizing your seekbar!
+
+• Updated YTLocalQueue, now it uses only one button to do three things in the video overlay
+
+• Added MaxTubeInfos tweak to show the YouTube version, the YTPlus versions and the MaxTube version in settings
+
+• Updated YTLowContrastMode, now it's disabled and less darker by default
+
+• Updated VolumeBoostYT, now it's disabled by default 
+
+• Added the number of the MaxTube version in the name of the IPA
+
 ## Supported YouTube Version
 <ul>
-   <li><strong>Latest confirmed:</strong> <em>21.45.4</em></li>
-   <li><strong>Date tested:</strong> <em>November 11, 2026</em></li>
+   <li><strong>Latest confirmed:</strong> <em>21.47.6</em></li>
+   <li><strong>Date tested:</strong> <em>November 28, 2026</em></li>
    <li><strong>YouTube Plus:</strong> <em>6.0</em></li>
+   <li><strong>MaxTube:</strong> <em>3.0</em></li>
 </ul>
 
 ## Supported YouTube Version For iOS 15
 <ul>
    <li><strong>Latest confirmed:</strong> <em>20.21.6</em></li>
-   <li><strong>Date tested:</strong> <em>November 11, 2026</em></li>
+   <li><strong>Date tested:</strong> <em>November 28, 2026</em></li>
    <li><strong>YouTube Plus:</strong> <em>6.0</em></li>
+   <li><strong>MaxTube:</strong> <em>3.0</em></li>
 </ul>
 
 ## Tweak Integration Details
@@ -383,7 +400,14 @@ Returned to the original VolumeBoostYT tweak because the fork used in MaxTube 1.
 <details>
  <summary>YTLocalQueue (only in MaxTube versions)</summary>
  <p>YTLocalQueue is a tweak initially developed by <a href="https://github.com/bpetrynski">bpetrynski</a>, but fixed by me and <a href="https://github.com/AppropriateNet2928">AppropriateNet2928</a> that adds 3 buttons to the video overlay to add the video to the queue, view the queue and go to the next video in the queue.</p>
- <p><strong>YTLocalQueue preferences</strong> are available in the <strong>YouTube settings</strong> under <strong>MaxTube Extras section</strong>.</p>
+ <p><strong>YTLocalQueue preferences</strong> are available in the <strong>YouTube settings</strong> under <strong>MaxTube Extras Tweaks section</strong>.</p>
+ <p>This tweak is closed source as I wanted to be a special feature for MaxTube, you can create the deb of it in the GitHub Actions in the "Generate deb files" workflow (soon).</p>
+</details>
+
+<details>
+ <summary>YTGIFBar (only in MaxTube versions)</summary>
+ <p>YTGIFBar is a tweak developed by me that trasform the seekbar scrubbler of YouTube in an animated GIF or a static photo; the default GIF is a running Pikatchu.</p>
+ <p><strong>YTGIFBar preferences</strong> are available in the <strong>YouTube settings</strong> under <strong>MaxTube Extras Tweaks section</strong>.</p>
  <p>This tweak is closed source as I wanted to be a special feature for MaxTube, you can create the deb of it in the GitHub Actions in the "Generate deb files" workflow (soon).</p>
 </details>
 
