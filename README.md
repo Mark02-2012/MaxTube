@@ -173,7 +173,7 @@ Review by [@qbap](https://github.com/qbap) on ONE Jailbreak: https://onejailbrea
 ## What Means MaxTube and YTPlusM
 <details>
  <summary><strong>Read here</strong></summary>
-<p><strong>MaxTube</strong> is my fork of <a href="https://github.com/dayanch96/YTLite">YTPlus/YTLite</a> that has <strong>fourteen more tweaks integrated</strong> (<a href="https://github.com/fosterbarnes/YTweaks">YTweaks</a>, <a href="https://github.com/castdrian/Gonerino">Gonerino</a>, <a href="https://github.com/PoomSmart/YouSpeed">YouSpeed</a>, <a href="https://github.com/arichornlover/YTLowContrastMode">YTLowContrastMode</a>, <a href="https://github.com/VasirakCalgux/VolumeBoostYT">VolumeBoostYT</a>, <a href="https://github.com/PoomSmart/YouGetCaption">YouGetCaption</a>, my tweak <a href="https://github.com/Mark02-2012/YTPlaybackFix">YTPlaybackFix</a>, <a href="https://github.com/PoomSmart/YouChooseQuality">YouChooseQuality</a>, <a href="https://github.com/Tonwalter888/YouShare">YouShare</a>, <a href="https://github.com/bhackel/YouLoop">YouLoop</a> <a href="https://github.com/PoomSmart/YouMute">YouMute</a>, YTLocalQueue and YTGIFBar) + YTPlus/YTLite without subscription required.
+<p><strong>MaxTube</strong> is my fork of <a href="https://github.com/dayanch96/YTLite">YTPlus/YTLite</a> that has <strong>nineteen more tweaks integrated</strong> (<a href="https://github.com/Mark02-2012/MaxTube#tweak-integration-details">Ream more here</a>) + YTPlus without subscription required.
 
 <strong>But why the old name was "YTPlusM"?</strong>
 Well, the original project is named <a href="https://github.com/dayanch96/YTLite">YTPlus</a>, so since my fork provides more advantages, I wanted to add an "M" to indicate that it's YTPlus, but improved by me, Mark02.
@@ -341,7 +341,7 @@ Returned to the original VolumeBoostYT tweak because the fork used in MaxTube 1.
  <summary>VolumeBoostYT (only in MaxTube versions, not in my iOS 15+ precompiled IPAs)</summary>
  <p>VolumeBoostYT is a tweak developed by <a href="https://github.com/VasirakCalgux">VasirakCalgux</a> that provides an independent, gesture-based volume control for the YouTube app, completely separate from the system volume.</p>
  <p><strong>VolumeBoostYT preferences</strong> are available in the <strong>YouTube settings</strong>.</p>
- <p>Source code and additional information are available <a href="https://github.com/VasirakCalgux/VolumeBoostYT">in VasirakCalgux's repository</a>.</p>
+ <p>Source code and additional information are available <a href="https://github.com/VasirakCalgux/VolumeBoostYT">in VasirakCalgux's repository, but in my repo I integrated my private fork of it</a>.</p>
 </details>
 
 <details>
