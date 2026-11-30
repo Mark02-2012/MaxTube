@@ -36,7 +36,6 @@
 - [Screenshots of YouTube Plus](#screenshots-of-youtube-plus)
 - [Main Features of YouTube Plus](#main-features-of-youtube-plus)
 - [FAQ](#faq)
-- [Reviews](#reviews)
 - [How to build YouTube Plus and MaxTube app using GitHub Actions](#how-to-build-youtube-plus-and-maxtube-app-using-github-actions)
 - [How to find decrypted YouTube IPAs](#how-to-find-decrypted-youtube-ipas)
 - [What Means MaxTube and YTPlusM](#what-means-maxtube-and-ytplusm)
@@ -91,9 +90,6 @@
 - [🇷🇺 ЧаВо на Русском](FAQs/FAQ_RU.md)
 - [🇮🇹 FAQ in Italiano](FAQs/FAQ_IT.md)
 - [🇵🇱 FAQ po polsku](FAQs/FAQ_PL.md)
-
-## Reviews
-Review by [@qbap](https://github.com/qbap) on ONE Jailbreak: https://onejailbreak.com/blog/youtube-plus/
 
 ## How to build YouTube Plus and MaxTube app using Github actions
 > [!NOTE]
