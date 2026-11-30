@@ -108,7 +108,7 @@
     <li>Mark or unmark the tweaks you want to integrate. Learn more about them in the <a href="#tweak-integration-details">Tweak Integration Details</a> section.</li>
     <li>Prepare a decrypted .ipa file <em>(if you don't know where to find it read <a href="#how-to-find-decrypted-youtube-ipas">this</a>)</em>, then upload it to a file provider (e.g., filebin.net, filemail.com, Dropbox or catbox.moe are recommended). Paste the URL of the decrypted IPA file in the provided field.</li>
     <li><strong>NOTE:</strong> Make sure to provide a direct download link to the file, not a link to a webpage. Otherwise, the process will fail <strong>(IF YOU USED DROPBOX, YOU HAVE TO CHANGE THE FINAL PART OF THE LINK FROM dl=0 TO dl=1).</strong></li>
-    <li>Enter the YTPlus/Lite version (starting from 5.1 to 5.2.2 cracked, no 5.2; <strong>the latest is selected by default</strong>). You can also change the BundleID and Display Name if desired.</li>
+    <li>Enter the YTPlus/Lite version (starting from 5.1 to 6.0 cracked, no 5.2; <strong>the latest is selected by default</strong>). You can also change the BundleID and Display Name if desired.</li>
     <li>Make sure all inputs are correct, then click <strong>Run workflow</strong> to start the process.</li>
     <li>Wait for the build to finish. You can download the IPA app from the releases section of your forked repo. (If you can't find the releases section, go to your forked repo and add /releases to the URL, i.e., github.com/user/YTPlusM/releases.)</li>
   </ol>
@@ -135,14 +135,11 @@
 <details>
   <summary>How to generate deb files of all the integrated tweaks (also for jailbreak)</summary>
   <ol>
-    <blockquote>
-      <p><strong>NOTE:</strong> All generated .deb files are built as rootless (iphoneos-arm64), except for YTPlus, which is compiled in rootful format (iphoneos-arm). If you are using a rootless jailbreak, please convert the YTPlus package using Derootifier.</p>
-    </blockquote>
     <li>If you already have a fork of MY repository MaxTube (ex YTPlusM), click on <strong>Sync fork</strong>, and if your branch is out-of-date, click on <strong>Update branch</strong>.</li>
     <li>Navigate to the <strong>Actions tab</strong> in your forked repository and select <strong>Generate deb files</strong>.</li>
     <li>Click the <strong>Run workflow</strong> button located on the right side.</li>
     <li>Mark or unmark the tweaks you want to generate. Learn more about them in the <a href="#tweak-integration-details">Tweak Integration Details</a> section.</li>
-    <li>Enter the YTPlus/Lite version (starting from 5.1 to 5.2.2 cracked, no 5.2; <strong>the latest is selected by default</strong>).</li>
+    <li>Enter the YTPlus/Lite version (starting from 5.1 to 6.0 cracked, no 5.2; <strong>the latest is selected by default</strong>).</li>
     <li>Make sure all inputs are correct, then click <strong>Run workflow</strong> to start the process.</li>
     <li>Wait for the build to finish. You can download the generated debs from the Artifacts section when the build has finished. (If you can't find the Artifacts section, reload the page.)</li>
   </ol>
@@ -393,14 +390,14 @@ Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you 
  <summary>YTLocalQueue (only in MaxTube versions)</summary>
  <p>YTLocalQueue is a tweak initially developed by <a href="https://github.com/bpetrynski">bpetrynski</a>, but fixed by me and <a href="https://github.com/AppropriateNet2928">AppropriateNet2928</a> that adds 3 buttons to the video overlay to add the video to the queue, view the queue and go to the next video in the queue.</p>
  <p><strong>YTLocalQueue preferences</strong> are available in the <strong>YouTube settings</strong> under <strong>MaxTube Extras Tweaks section</strong>.</p>
- <p>This tweak is closed source as I wanted to be a special feature for MaxTube, you can create the deb of it in the GitHub Actions in the "Generate deb files" workflow (soon).</p>
+ <p>This tweak is closed source as I wanted to be a special feature for MaxTube, you can create the deb of it in the GitHub Actions in the "Generate deb files" workflow.</p>
 </details>
 
 <details>
  <summary>YTGIFBar (only in MaxTube versions)</summary>
  <p>YTGIFBar is a tweak developed by me that trasform the seekbar scrubbler of YouTube in an animated GIF or a static photo; the default GIF is a running Pikatchu.</p>
  <p><strong>YTGIFBar preferences</strong> are available in the <strong>YouTube settings</strong> under <strong>MaxTube Extras Tweaks section</strong>.</p>
- <p>This tweak is closed source as I wanted to be a special feature for MaxTube, you can create the deb of it in the GitHub Actions in the "Generate deb files" workflow (soon).</p>
+ <p>This tweak is closed source as I wanted to be a special feature for MaxTube, you can create the deb of it in the GitHub Actions in the "Generate deb files" workflow.</p>
 </details>
 
 
