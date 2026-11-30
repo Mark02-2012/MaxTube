@@ -64,7 +64,7 @@ on:
        default: false
 
       enable_VolumeBoostYT:
-       description: "Generate VolumeBoostYT (MaxTube)"
+       description: "Generate VolumeBoostYT (not compatible with iOS 15; MaxTube)"
        type: boolean
        required: true
        default: false
@@ -76,7 +76,7 @@ on:
        default: false
 
       enable_ytpf:
-       description: "Generate YTPlaybackFix, my tweak! (MaxTube)"
+       description: "Generate YTPlaybackFix (MaxTube)"
        type: boolean
        required: true
        default: false
@@ -100,26 +100,38 @@ on:
        default: false
 
       enable_youloop:
-       description: "NEW! Generate YouLoop (MaxTube)"
+       description: "Generate YouLoop (MaxTube)"
        type: boolean
        required: true
        default: false
 
       enable_youmute:
-       description: "NEW! Generate YouMute (MaxTube)"
+       description: "Generate YouMute (MaxTube)"
        type: boolean
        required: true
        default: false
 
+      enable_ytlocalqueue:
+        description: "Generate YTLocalQueue (MaxTube)"
+        type: boolean
+        required: true
+        default: false
+
+      enable_ytgifbar:
+        description: "NEW! Generate YTGIFBar (MaxTube)"
+        type: boolean
+        required: true
+        default: false
+
       tweak_version:
-        description: "The version of YTPlus/YTLite to generate (rootful, but you can use Derootifier to convert it to rootless). Versions that you can generate are from 5.1 to 5.2.2 (no 5.2; all without subscription required)"
-        default: "5.2.2"
+        description: "The version of YTPlus to generate. Versions that you can use are from 5.1 to 6.0 (no 5.2)"
+        default: "6.0"
         required: true
         type: string
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true     
+  cancel-in-progress: true 
 
 jobs:
   build-tweaks:
@@ -246,10 +258,6 @@ jobs:
         if: ${{ inputs.enable_YTLCM }}
         run: git clone --quiet --depth=1 https://github.com/Mark02-2012/YTLowContrastMode.git
 
-      - name: Clone VolumeBoostYT
-        if: ${{ inputs.enable_VolumeBoostYT }}
-        run: git clone --quiet --depth=1 https://github.com/VasirakCalgux/VolumeBoostYT.git
-
       - name: Clone YouGetCaption
         if: ${{ inputs.enable_YouGetCaption }}
         run: git clone --quiet --depth=1 https://github.com/PoomSmart/YouGetCaption.git
@@ -323,6 +331,11 @@ jobs:
         run: |
           cd YTweaks && make clean package DEBUG=0 FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
 
+      - name: Setup Go
+        uses: actions/setup-go@v7
+        with:
+         go-version: 'stable'
+
       - name: Build Gonerino
         if: ${{ inputs.enable_gonerino }}
         run: |
@@ -337,11 +350,6 @@ jobs:
         if: ${{ inputs.enable_YTLCM }}
         run: |
           cd YTLowContrastMode && make clean package DEBUG=0 FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
-
-      - name: Build VolumeBoostYT
-        if: ${{ inputs.enable_VolumeBoostYT }}
-        run: |
-          cd VolumeBoostYT && make clean package DEBUG=0 FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
           
       - name: Build YouGetCaption
         if: ${{ inputs.enable_YouGetCaption }}
@@ -372,13 +380,34 @@ jobs:
         if: ${{ inputs.enable_youloop }}
         run: |
           cd YouLoop && make clean package DEBUG=0 FINALPACKAGE=1
-          mv packages/*.deb ../youloop.deb
 
       - name: Build YouMute
         if: ${{ inputs.enable_youmute }}
         run: |
           cd YouMute && make clean package DEBUG=0 FINALPACKAGE=1
-          mv packages/*.deb ../youmute.deb
+
+      - name: Download YTLocalQueue 1.1.0
+        if: ${{ inputs.enable_ytlocalqueue }}
+        run: |
+          wget "https://files.catbox.moe/3t8zb2.deb" --no-verbose -O ytlocalqueue.deb
+
+      - name: Download VolumeBoostYT 1.0.0
+        if: ${{ inputs.enable_VolumeBoostYT }}
+        run: |
+          wget "https://files.catbox.moe/obp5m6.deb" --no-verbose -O volumeboostyt.deb
+
+      - name: Download YTGIFBar 0.1.5
+        if: ${{ inputs.enable_ytgifbar }}
+        run: |
+          wget "https://files.catbox.moe/ot36b9.deb" --no-verbose -O ytgifbar.deb
+
+      - name: Download MaxTubeSections 1.4.0
+        run: |
+          wget "https://files.catbox.moe/qqhvsg.deb" --no-verbose -O maxtubesections.deb
+
+      - name: Download MaxTubeInfos 1.0.0
+        run: |
+          wget "https://files.catbox.moe/tlaxxn.deb" --no-verbose -O maxtubeinfos.deb
 
       - name: Clone Open in YouTube (Safari extension)
         run: |
