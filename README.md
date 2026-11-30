@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-   <strong>Want more info about my MaxTube?</strong> Read <a href="#what-means-maxtube-and-ytplusm">What Means MaxTube and YTPlusM DIY</a>.
+   <strong>Want more info about my MaxTube?</strong> Read <a href="#what-means-maxtube-and-ytplusm">What Means MaxTube and YTPlusM</a>.
 </p>
 
 <p align="center">
