@@ -173,12 +173,17 @@ jobs:
         run: |
           wget "https://files.catbox.moe/3t8zb2.deb" --no-verbose -O ytlocalqueue.deb
 
+      - name: Download VolumeBoostYT 1.0.0
+        if: ${{ inputs.enable_VolumeBoostYT }}
+        run: |
+          wget "https://files.catbox.moe/obp5m6.deb" --no-verbose -O volumeboostyt.deb
+
       - name: Download YTGIFBar 0.1.5
         if: ${{ inputs.enable_ytgifbar }}
         run: |
           wget "https://files.catbox.moe/ot36b9.deb" --no-verbose -O ytgifbar.deb
 
-      - name: Download MaxTube Sections 1.4.0
+      - name: Download MaxTubeSections 1.4.0
         run: |
           wget "https://files.catbox.moe/qqhvsg.deb" --no-verbose -O maxtubesections.deb
 
@@ -265,10 +270,6 @@ jobs:
       - name: Clone YTLowContrastMode
         if: ${{ inputs.enable_ytlcm }}
         run: git clone --quiet --depth=1 https://github.com/Mark02-2012/YTLowContrastMode.git
-
-      - name: Clone VolumeBoostYT
-        if: ${{ inputs.enable_VolumeBoostYT }}
-        run: git clone --quiet --depth=1 https://github.com/irum0320/VolumeBoostYT.git
 
       - name: Clone YouGetCaption
         if: ${{ inputs.enable_YouGetCaption }}
@@ -374,12 +375,6 @@ jobs:
         run: |
           cd YTLowContrastMode && make clean package DEBUG=0 FINALPACKAGE=1
           mv packages/*.deb ../ytlcm.deb
-
-      - name: Build VolumeBoostYT
-        if: ${{ inputs.enable_VolumeBoostYT }}
-        run: |
-          cd VolumeBoostYT && make clean package DEBUG=0 FINALPACKAGE=1
-          mv packages/*.deb ../volumeboostyt.deb
           
       - name: Build YouGetCaption
         if: ${{ inputs.enable_YouGetCaption }}
