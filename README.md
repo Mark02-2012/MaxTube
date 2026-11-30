@@ -28,9 +28,14 @@
    <strong>Want more info about my MaxTube?</strong> Read <a href="#what-means-maxtube-and-ytplusm">What Means MaxTube and YTPlusM DIY</a>.
 </p>
 
-<h1 align="center">Must read</h1>
-
-### FOR PRECOMPILED RELEASES AND ANNOUNCEMENTS JOIN MY TELEGRAM CHANNEL 👉[LINK TO JOIN](https://t.me/Mark02workshop_official)👈 (If t.me links do not work, search for this on Telegram: `@Mark02workshop_official`)
+<p align="center">
+    <a href="https://t.me/Mark02workshop_official">
+        <picture>
+            <img width="500px"
+                src="Resources/telegram.png" />
+        </picture>
+    </a>
+</p>
 
 ## Table of Contents
 - [Screenshots of YouTube Plus](#screenshots-of-youtube-plus)
