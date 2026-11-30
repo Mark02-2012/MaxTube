@@ -177,21 +177,26 @@ Well, the original project is named <a href="https://github.com/dayanch96/YTLite
 </details>
 
 ## MaxTube versions changelog
-<li><strong>1.0 (April 14 2026):</strong></li>
-First release, added YTweaks, Gonerino and YouSpeed injectable
-<li><strong>1.1 (May 5 2026):</strong></li>
-Finally! YTLowContrastMode added, supporting also newest YT IPAs
-<li><strong>1.2 (May 11 2026):</strong></li>
-Added VolumeBoostYT and YouGetCaption
-<li><strong>1.3 (June 24 2026):</strong></li>
-Created by myself and added YTPlaybackFix
-<li><strong>1.4 (July 12 2026):</strong></li>
-Added YouChooseQuality, YouShare and PleaseDontStopTheMusic + replaced YTLowContrastMode with my new fork of it where I added a setting section
-<li><strong>1.4.2 (July 17 2026):</strong></li>
-Updated YouTube Plus from 5.2.1 to 5.2.2; cracked by <a href="https://www.reddit.com/u/shinewake/s/ZeFbBOkUAa">zarzel</a> and compiled the .deb by myself
-<li><strong>1.5 (August 24 2026):</strong></li>
-• Changed name from YTPlusM to MaxTube
+<details><summary><strong>1.0 (April 14 2026)</strong></summary>
+First release, added YTweaks, Gonerino and YouSpeed injectable</details>
 
+<details><summary><strong>1.1 (May 5 2026)</strong></summary>
+Finally! YTLowContrastMode added, supporting also newest YT IPAs</details>
+
+<details><summary><strong>1.2 (May 11 2026)</strong></summary>
+Added VolumeBoostYT and YouGetCaption</details>
+
+<details><summary><strong>1.3 (June 24 2026)</strong></summary>
+Created by myself and added YTPlaybackFix</details>
+
+<details><summary><strong>1.4 (July 12 2026)</strong></summary>
+Added YouChooseQuality, YouShare and PleaseDontStopTheMusic + replaced YTLowContrastMode with my new fork of it where I added a setting section</details>
+
+<details><summary><strong>1.4.2 (July 17 2026)</strong></summary>
+Updated YouTube Plus from 5.2.1 to 5.2.2; cracked by <a href="https://www.reddit.com/u/shinewake/s/ZeFbBOkUAa">zarzel</a> and compiled the .deb by myself</details>
+
+<details><summary><strong>1.5 (August 24 2026)</strong></summary>
+• Changed name from YTPlusM to MaxTube
 
 • Fixed YTLowContrastMode setting section not showing in 20.x versions.
 
@@ -199,39 +204,41 @@ Updated YouTube Plus from 5.2.1 to 5.2.2; cracked by <a href="https://www.reddit
 
 • Replaced Gonerino by castdrian with the fork YGonerino by fosterbarnes.
 
-• Updated my tweak YTPlaybackFix. It is now a combination of my method (refreshing the video player when it detects the error; fixed the loop issue, incompatibility with 20.x versions of YouTube, added support for error code 0, and incompatibility with RootHide Patcher) and the method by @AppropriateNet_2928 named YouFixPlaybackIssues (spoof client and experimental PoToken bypass). Includes a setting section to enable/disable each method. Both are enabled by default.
-<li><strong>1.5.3 (August 30 2026):</strong></li>
-Replaced VolumeBoostYT by irum0320 with the fork by candyzp
-<li><strong>1.5.4 (September 1 2026):</strong></li>
-Returned to the original VolumeBoostYT tweak because the fork used in MaxTube 1.5.3 was buggy.
-<li><strong>1.6 (September 12 2026):</strong></li>
-• Updated YTPlaybackFix (specifically Spoof Client method, now spoofs to TV Simply client as Android VR is now broken and has buffers)
+• Updated my tweak YTPlaybackFix. It is now a combination of my method (refreshing the video player when it detects the error; fixed the loop issue, incompatibility with 20.x versions of YouTube, added support for error code 0, and incompatibility with RootHide Patcher) and the method by @AppropriateNet_2928 named YouFixPlaybackIssues (spoof client and experimental PoToken bypass). Includes a setting section to enable/disable each method. Both are enabled by default.</details>
 
+<details><summary><strong>1.5.3 (August 30 2026)</strong></summary>
+Replaced VolumeBoostYT by irum0320 with the fork by candyzp</details>
+
+<details><summary><strong>1.5.4 (September 1 2026)</strong></summary>
+Returned to the original VolumeBoostYT tweak because the fork used in MaxTube 1.5.3 was buggy.</details>
+
+<details><summary><strong>1.6 (September 12 2026)</strong></summary>
+• Updated YTPlaybackFix (specifically Spoof Client method, now spoofs to TV Simply client as Android VR is now broken and has buffers)
 
 • Using again the fork of VolumeBoostYT by candyzp because he fixed a lot of issues
 
-• Removed PleaseDontStopTheMusic because it caused issues with calls and audio
+• Removed PleaseDontStopTheMusic because it caused issues with calls and audio</details>
 
-<li><strong>1.6.2 (September 14 2026):</strong></li>
-• Fixed Gonerino lag issue in playlists
+<details><summary><strong>1.6.2 (September 14 2026)</strong></summary>
+Fixed Gonerino lag issue in playlists</details>
 
-<li><strong>1.7 (September 26 2026):</strong></li>
+<details><summary><strong>1.7 (September 26 2026)</strong></summary>
 • Updated YTPlus to version 6.0b1
 
-• My tweak YTPlaybackFix will not be in my prebulit IPAs anymore, as YTPlus now has its own and seems better, and also Gonerino will not be anymore in my pre-compiled IPAs, because it caused issues, but if you want them you can build an IPA by yourself with them with GitHub Actions
+• My tweak YTPlaybackFix will not be in my prebulit IPAs anymore, as YTPlus now has its own and seems better, and also Gonerino will not be anymore in my pre-compiled IPAs, because it caused issues, but if you want them you can build an IPA by yourself with them with GitHub Actions</details>
 
-<li><strong>2.0 (October 4 2026):</strong></li>
+<details><summary><strong>2.0 (October 4 2026)</strong></summary>
 • MaxTube now offers extra features, grouped in a new section in YouTube settings called "MaxTube Extras". These extras are tweaks created or forked by me, which currently include my fork of YTLowContrastMode and my fixed copy of the YTLocalQueue tweak; You can use YTLocalQueue by opening a video and clicking the new buttons in the overlay to add and/or skip videos in the queue, and also to view the videos in your queue
 
-• Updated YTPlus to 6.0b2, which should also fix some video issues
+• Updated YTPlus to 6.0b2, which should also fix some video issues</details>
 
-<li><strong>2.1 (October 22 2026):</strong></li>
-• Fixed duplicated YTLocalQueue setting section
+<details><summary><strong>2.1 (October 22 2026)</strong></summary>
+Fixed duplicated YTLocalQueue setting section</details>
 
-<li><strong>2.1.1 (November 11 2026):</strong></li>
-• Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you may be experiencing; if you encounter problems with it in LiveContainer, please let me know, though it should be working normally)
+<details><summary><strong>2.1.1 (November 11 2026)</strong></summary>
+Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you may be experiencing; if you encounter problems with it in LiveContainer, please let me know, though it should be working normally)</details>
 
-<li><strong>3.0 (November 28 2026):</strong></li>
+<details><summary><strong>3.0 (November 28 2026)</strong></summary>
 • Settings are now divided into multiple parts for specific tweaks; the MaxTube Extras Tweak section remains dedicated to my tweaks/forks of tweaks
 
 • Added YTGIFBar, a tweak to trasform the seekbar scrubbler of YouTube in an animated GIF or a static photo; the default GIF is a running Pikatchu, enjoy customizing your seekbar!
@@ -244,7 +251,7 @@ Returned to the original VolumeBoostYT tweak because the fork used in MaxTube 1.
 
 • Updated VolumeBoostYT, now it's disabled by default 
 
-• Added the number of the MaxTube version in the name of the IPA
+• Added the number of the MaxTube version in the name of the IPA</details>
 
 ## Supported YouTube Version
 <ul>
