@@ -171,7 +171,7 @@
 ## What Means MaxTube and YTPlusM
 <details>
  <summary><strong>Read here</strong></summary>
-<p><strong>MaxTube</strong> is my fork of <a href="https://github.com/dayanch96/YTLite">YTPlus/YTLite</a> that has <strong>13</strong> more tweaks integrated</strong> (<a href="https://github.com/Mark02-2012/MaxTube#tweak-integration-details">Ream more here</a>) + YTPlus without subscription required.
+<p><strong>MaxTube</strong> is my fork of <a href="https://github.com/dayanch96/YTLite">YTPlus</a> that has <strong>13</strong> more tweaks integrated</strong> (<a href="https://github.com/Mark02-2012/MaxTube#tweak-integration-details">Read more here</a>) + YTPlus without subscription required.
 
 <strong>But why the old name was "YTPlusM"?</strong>
 Well, the original project is named <a href="https://github.com/dayanch96/YTLite">YTPlus</a>, so since my fork provides more advantages, I wanted to add an "M" to indicate that it's YTPlus, but improved by me, Mark02.
