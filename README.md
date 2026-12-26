@@ -17,7 +17,7 @@
 </h3>
 
 <p align="center">
-   Fork this repo to build yourself YTPlus and MaxTube IPAs (with <a href="https://github.com/dayanch96/YTLite">YTPlus</a>. from 5.1 to 6.0, no 5.2) without DRM subscription/paywall or <a href="https://t.me/Mark02workshop_official">join my telegram channel</a> for updates, communications and pre-compiled releases.
+   Fork this repo to build yourself YTPlus and MaxTube IPAs (with <a href="https://github.com/dayanch96/YTLite">YTPlus</a>. from 5.1 to 6.0.3, no 5.2) without DRM subscription/paywall or <a href="https://t.me/Mark02workshop_official">join my telegram channel</a> for updates, communications and pre-compiled releases.
 </p>
 
 <p align="center">
@@ -113,7 +113,7 @@
     <li>Mark or unmark the tweaks you want to integrate. Learn more about them in the <a href="#tweak-integration-details">Tweak Integration Details</a> section.</li>
     <li>Prepare a decrypted .ipa file <em>(if you don't know where to find it read <a href="#how-to-find-decrypted-youtube-ipas">this</a>)</em>, then upload it to a file provider (e.g., filebin.net, filemail.com, Dropbox or catbox.moe are recommended). Paste the URL of the decrypted IPA file in the provided field.</li>
     <li><strong>NOTE:</strong> Make sure to provide a direct download link to the file, not a link to a webpage. Otherwise, the process will fail <strong>(IF YOU USED DROPBOX, YOU HAVE TO CHANGE THE FINAL PART OF THE LINK FROM dl=0 TO dl=1).</strong></li>
-    <li>Enter the YTPlus/Lite version (starting from 5.1 to 6.0 cracked, no 5.2; <strong>the latest is selected by default</strong>). You can also change the BundleID and Display Name if desired.</li>
+    <li>Enter the YTPlus/Lite version (starting from 5.1 to 6.0.3 cracked, no 5.2; <strong>the latest is selected by default</strong>). You can also change the BundleID and Display Name if desired.</li>
     <li>Make sure all inputs are correct, then click <strong>Run workflow</strong> to start the process.</li>
     <li>Wait for the build to finish. You can download the IPA app from the releases section of your forked repo. (If you can't find the releases section, go to your forked repo and add /releases to the URL, i.e., github.com/user/YTPlusM/releases.)</li>
   </ol>
@@ -144,7 +144,7 @@
     <li>Navigate to the <strong>Actions tab</strong> in your forked repository and select <strong>Generate deb files</strong>.</li>
     <li>Click the <strong>Run workflow</strong> button located on the right side.</li>
     <li>Mark or unmark the tweaks you want to generate. Learn more about them in the <a href="#tweak-integration-details">Tweak Integration Details</a> section.</li>
-    <li>Enter the YTPlus/Lite version (starting from 5.1 to 6.0 cracked, no 5.2; <strong>the latest is selected by default</strong>).</li>
+    <li>Enter the YTPlus/Lite version (starting from 5.1 to 6.0.3 cracked, no 5.2; <strong>the latest is selected by default</strong>).</li>
     <li>Make sure all inputs are correct, then click <strong>Run workflow</strong> to start the process.</li>
     <li>Wait for the build to finish. You can download the generated debs from the Artifacts section when the build has finished. (If you can't find the Artifacts section, reload the page.)</li>
   </ol>
@@ -254,6 +254,14 @@ Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you 
 • Updated VolumeBoostYT, now it's disabled by default 
 
 • Added the number of the MaxTube version in the name of the IPA</details>
+
+<details><summary><strong>3.1 (December 26 2026)</strong></summary>
+• Updated YTPlus from 6.0 to 6.0.3
+(Changelog of YTPlus 6.0.3)
+
+• Removed TEMPORARILY YTVideoOverlay and its tweaks as it caused a crash with YTPlus; will update as soon as possible, re-adding them when Dan fixes this
+
+• Updated YTLocalQueue; now you can add a video to the queue without opening the video by tapping the three dots under the video</details>
 
 ## Supported YouTube Version
 <ul>
